@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> For Dapr messaging examples, see the [Dapr quickstarts](https://github.com/dapr/quickstarts).
+
 # Sync vs async messaging with Dapr and JavaScript
 
 Examples of sync and async microservice messaging with Dapr and JavaScript.
